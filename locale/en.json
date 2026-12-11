@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows Background Operation Plugin",
+    "description": "Perform background operations on Windows windows without stealing foreground focus. Supports finding windows, taking screenshots, clicking, typing text, scrolling, sending keys, undoing actions, and waiting for conditions. All operations use PostMessage/SendMessageTimeout to avoid global input injection."
+  }
+}

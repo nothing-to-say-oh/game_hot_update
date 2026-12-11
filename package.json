@@ -1,0 +1,36 @@
+{
+  "name": "dsh-winbg",
+  "version": "1.0.0",
+  "description": "Windows window automation plugin for DeepSeek Harness: per-hwnd screenshots (PrintWindow, works even when occluded), SendInput mouse/keyboard, PostMessage clicks, joystick swipes, and window discovery. Ships a compiled native helper (winbg.exe); the C# source is not distributed.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "windows",
+    "automation",
+    "screenshot",
+    "sendinput",
+    "postmessage",
+    "window-control"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "bin/winbg.exe",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

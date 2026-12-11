@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows 后台操作插件",
+    "description": "在不抢占前台焦点的情况下对 Windows 窗口执行后台操作。支持查找窗口、截图、点击、输入文本、滚动、发送按键、撤销操作和等待条件。所有操作使用 PostMessage/SendMessageTimeout，避免全局输入注入。"
+  }
+}
