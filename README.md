@@ -26,7 +26,7 @@ Windows window-automation plugin for [DeepSeek Harness](https://www.deepseek.com
 Prebuilt tarball from the latest release:
 
 ```
-dsh plugin --profile <name> add https://github.com/nothing-to-say-oh/game_hot_update/releases/latest/download/dsh-winbg.tgz
+dsh plugin --profile <name> add https://github.com/nothing-to-say-oh/dsh-winbg/releases/latest/download/dsh-winbg.tgz
 ```
 
 ## Notes / 说明
